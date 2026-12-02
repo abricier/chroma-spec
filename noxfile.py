@@ -19,7 +19,7 @@ except ImportError:
 
 
 package = "chroma_spec"
-python_versions = ["3.10"]
+python_versions = ["3.11"]
 nox.options.sessions = "lint", "tests", "coverage"
 nox.needs_version = ">= 2023.4.22"
 locations = "chroma_spec", "tests", "docs", "noxfile.py", "docs/conf.py"
