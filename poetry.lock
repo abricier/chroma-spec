@@ -884,18 +884,18 @@ pyflakes = ">=2.5.0,<2.6.0"
 
 [[package]]
 name = "flake8-black"
-version = "0.3.7"
+version = "0.5.0"
 description = "flake8 plugin to call black as a code style validator"
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "flake8_black-0.3.7-py3-none-any.whl", hash = "sha256:366215fbe9ee3d5a7e72710da9be871f52392e568ebd2821a16cd5f3a046d291"},
-    {file = "flake8_black-0.3.7.tar.gz", hash = "sha256:a77f46d9b20414749d29a8b3c3abdc367b7b41ea977e55629467304c37c3b6ba"},
+    {file = "flake8_black-0.5.0-py3-none-any.whl", hash = "sha256:28c16f3c5421d1831ce27177926dbaa1d6d460da475afdcd230d409c35495ae7"},
+    {file = "flake8_black-0.5.0.tar.gz", hash = "sha256:7b71a1ae3eff428014d4cee8b9e8ea38f384f60bde89f0dad5882f2f9ed72469"},
 ]
 
 [package.dependencies]
-black = ">=22.1.0,<25.9.0"
+black = ">=22.1.0"
 flake8 = ">=3"
 
 [package.extras]
@@ -3918,4 +3918,4 @@ test = ["mypy", "pre-commit", "pytest", "pytest-asyncio", "websockets (>=10.0)"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<3.15"
-content-hash = "37b32178213f0b9c4b817f57381c68c5abd851dd964ee2fe5aa56e960f2a87cc"
+content-hash = "29c0dfb03d77164547558e9a9dab0b0a3aa5fa21c1c33e285e373da9d42cc954"
