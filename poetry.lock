@@ -3475,20 +3475,24 @@ docs = ["furo", "ipython", "myst-parser", "sphinx-copybutton", "sphinx-inline-ta
 
 [[package]]
 name = "sphinx-click"
-version = "6.0.0"
+version = "6.3.0"
 description = "Sphinx extension that automatically documents click applications"
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "sphinx_click-6.0.0-py3-none-any.whl", hash = "sha256:1e0a3c83bcb7c55497751b19d07ebe56b5d7b85eb76dd399cf9061b497adc317"},
-    {file = "sphinx_click-6.0.0.tar.gz", hash = "sha256:f5d664321dc0c6622ff019f1e1c84e58ce0cecfddeb510e004cf60c2a3ab465b"},
+    {file = "sphinx_click-6.3.0-py3-none-any.whl", hash = "sha256:5d2200a86316f2c75490f148268df66dffd74dc480ef8bdd0c5a8098c954cd38"},
+    {file = "sphinx_click-6.3.0.tar.gz", hash = "sha256:2bff8b793c9ffd65609409e15a65f1f019caf02ad160ebe8837b1fa4e1bc1bc0"},
 ]
 
 [package.dependencies]
 click = ">=8.0"
 docutils = "*"
 sphinx = ">=4.0"
+
+[package.extras]
+docs = ["reno"]
+test = ["pytest", "pytest-cov"]
 
 [[package]]
 name = "sphinxcontrib-applehelp"
@@ -4003,4 +4007,4 @@ test = ["mypy", "pre-commit", "pytest", "pytest-asyncio", "websockets (>=10.0)"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<3.15"
-content-hash = "dab31aedea6abd76c60c459147e96ca7c6ea549599040f577f3545de3ff38858"
+content-hash = "8c7bfc4c5d667f660fa2950d47df9ff12be433012dc2e82a8c0b8802424ad058"
